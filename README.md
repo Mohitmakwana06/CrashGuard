@@ -99,6 +99,12 @@ management, and emergency notification layers.
        width="100%">
 </p>
 
+<p align="center">
+  <img src="circuit_diagram.png"
+       alt="Circuit Diagram"
+       width="100%">
+</p>
+
 ### High-level architecture
 
 ``` text
@@ -547,6 +553,26 @@ Record actual results, timestamps, and any false-positive/false-negative
 observations when evaluating the detection logic.
 
 ------------------------------------------------------------------------
+
+## 📸 Prototype Gallery
+
+Here is a closer look at the physical implementation of CrashGuard, including the hardware integration, circuit assembly, and working prototype.
+
+### 🔧 Hardware Prototype
+
+<p align="center">
+    <img src="prototype_front.jpeg" 
+        width="75%" 
+        alt="CrashGuard hardware prototype"> 
+</p>
+
+### ⚡ Circuit Implementation
+
+<p align="center">   
+    <img src="docs/images/circuit.jpeg" 
+        width="75%" 
+        alt="CrashGuard circuit implementation"> 
+</p>
 
 ## ⚠️ Safety, Reliability and Limitations
 
