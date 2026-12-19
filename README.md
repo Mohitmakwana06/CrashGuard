@@ -94,7 +94,7 @@ of CrashGuard, showing the sensing, processing, power
 management, and emergency notification layers.
 
 <p align="center">
-  <img src="docs/images/architecture.png"
+  <img src="architecture.png"
        alt="CrashGuard System Architecture"
        width="100%">
 </p>
